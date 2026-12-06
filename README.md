@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://git-wrapped.com/profiles/Nuuuuk"><img src="https://git-wrapped.com/api/github/wrapped-card?username=Nuuuuk&theme=0" width="49.6%" alt="My 2026 GitHub Wrapped"></a>
-  <img src="media/arch.webp" width="49.6%" alt="Parametric architecture studies">
+  <a href="https://www.leiwu.co/_astro/variants_B.DCwwuf4v_ZmxqgG.jpg"><img src="media/arch.webp" width="49.6%" alt="Parametric architecture studies"></a>
 </p>
 
 **Pipeline developer, technical artist.** I build tools and pipelines for games and films, and get them running in Unreal. Previously at SideFX. Based in Toronto.
